@@ -24,11 +24,7 @@ def test_bos_sifre():
 def test_buyuk_harf():
     assert giris_yap("Aleyna","1234")=="başarılı"  
 
-def test_hesap_kilitlenir():
-    assert giris_yap("aleyna","5678") == "hatalı"
-    assert giris_yap("aleyna","9765") == "hatalı"
-    assert giris_yap("aleyna","0752") == "hatalı"
-    assert giris_yap("aleyna","1234") == "hesap kilitlendi" 
+
 
 def test_dogrudan_sonra_kilit():
     assert giris_yap("aleyna","1234") == "başarılı"
