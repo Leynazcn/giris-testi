@@ -2,6 +2,10 @@
 
 Python ile yazılmış küçük bir giriş sayfası ve otomatik testleri.
 
+![Tarayıcı giriş sayfasını kendi kendine deniyor](giris-testi.gif)
+
+Tarayıcı sayfayı kendi kendine deniyor: doğru şifre, 3 yanlış şifre, sonra kilitlenen hesap.
+
 ## Kurallar
 
 - Doğru bilgilerle giriş yapılır, kullanıcı adında büyük/küçük harf fark etmez.
