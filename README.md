@@ -2,7 +2,7 @@
 
 Python ile yazılmış küçük bir giriş sayfası ve otomatik testleri.
 
-![Tarayıcı giriş sayfasını kendi kendine deniyor](giris-testi.gif)
+![Tarayıcı giriş sayfasını kendi kendine deniyor](giris-testi.)
 
 Tarayıcı sayfayı kendi kendine deniyor: doğru şifre, 3 yanlış şifre, sonra kilitlenen hesap.
 
